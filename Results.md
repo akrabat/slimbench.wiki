@@ -16,6 +16,7 @@
     Shortest transaction:        0.00                 0.02                 0.00
 
 2017-06-04 15:40:46 Amazon t2.micro (Ubuntu 16.04):
+
                             Slim 2 (empty)          Slim 3 (empty)          Slim 4 (empty)
     Transactions:                4651 hits               2972 hits               2927 hits
     Availability:              100.00 %                100.00 %                100.00 %
